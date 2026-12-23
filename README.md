@@ -1,5 +1,4 @@
-# About-Me
-A Professional portfolio documenting my journey as a young aspirant
+
 <h1 align="center">Hi, I'm an Engineering Student 👋</h1>
 
 <h3 align="center">
